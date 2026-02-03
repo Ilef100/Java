@@ -25,5 +25,20 @@ public class ZooManagement {
         }
 
         System.out.println(zooName + " comporte " + nbrCages + " cages");
+
+
+
+        // Création d'un animal [cite: 23, 33]
+        Animal lion = new Animal("Felidae", "Simba", 5, true);
+
+        // Création du zoo [cite: 24]
+        Zoo myZoo = new Zoo("Belvédère", "Tunis", 30);
+
+        // Affichage via la méthode personnalisée [cite: 39]
+        myZoo.displayZoo();
+
+        // Affichage via toString() (Instruction 9) [cite: 40, 44]
+        System.out.println(myZoo);
+        System.out.println(lion);
     }
 }
