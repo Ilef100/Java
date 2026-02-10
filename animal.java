@@ -4,7 +4,6 @@ public class Animal {
     int age;
     boolean isMammal;
 
-    // Constructeur paramétré
     public Animal(String family, String name, int age, boolean isMammal) {
         this.family = family;
         this.name = name;
@@ -12,11 +11,16 @@ public class Animal {
         this.isMammal = isMammal;
     }
 
-    // (Instruction 9)
+
+    public String getName() {
+        return name;
+    }
+
     @Override
     public String toString() {
         return "Animal [Famille: " + family + ", Nom: " + name + ", Age: " + age + ", Mammifère: " + isMammal + "]";
     }
+}
 }
 
 //(Instruction 6) Le code dans le main est beaucoup plus court et lisible. Au lieu d'affecter chaque attribut ligne par ligne (lion.name = "Simba"; etc.), on initialise tout en une seule ligne lors de la création de l'objet.
